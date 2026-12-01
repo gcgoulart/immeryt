@@ -1,0 +1,279 @@
+{
+  "extName": {
+    "message": "Immerty"
+  },
+  "extDescription": {
+    "message": "Mostra no YouTube só vídeos falados no idioma escolhido e com legendas oficiais."
+  },
+  "popupSubtitleOn": {
+    "message": "Filtro ativo no YouTube"
+  },
+  "popupSubtitleOff": {
+    "message": "Filtro pausado"
+  },
+  "toggleEnabledAria": {
+    "message": "Ativar ou pausar filtro"
+  },
+  "languageLabel": {
+    "message": "Idioma desejado"
+  },
+  "optOriginalAudio": {
+    "message": "Exigir que o vídeo seja falado neste idioma"
+  },
+  "optAutoCcSearch": {
+    "message": "Ativar filtro de legendas do YouTube nas buscas"
+  },
+  "optAutoLoad": {
+    "message": "Carregar mais vídeos automaticamente no início"
+  },
+  "hintOriginalOn": {
+    "message": "Exibe só vídeos falados nesse idioma e com legenda oficial. Vídeos dublados ficam ocultos."
+  },
+  "hintOriginalOff": {
+    "message": "Exibe vídeos com legenda oficial nesse idioma, mesmo que o áudio seja em outro idioma."
+  },
+  "discoverLabel": {
+    "message": "Descobrir vídeos neste idioma"
+  },
+  "interestsLabel": {
+    "message": "Meus interesses"
+  },
+  "interestPlaceholder": {
+    "message": "Ex: Zelda, café, história..."
+  },
+  "addInterestAria": {
+    "message": "Adicionar interesse"
+  },
+  "removeInterestAria": {
+    "message": "Remover $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "interestsEmptyHint": {
+    "message": "Adicione temas que você gosta para gerar buscas prontas no idioma escolhido."
+  },
+  "statsLabel": {
+    "message": "Nesta página do YouTube"
+  },
+  "checking": {
+    "message": "Verificando..."
+  },
+  "pendingOne": {
+    "message": "Verificando 1 vídeo..."
+  },
+  "pendingMany": {
+    "message": "Verificando $p1$ vídeos...",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "statShown": {
+    "message": "Exibidos"
+  },
+  "statHidden": {
+    "message": "Ocultos"
+  },
+  "nonYoutubeMsg": {
+    "message": "Abra uma aba do YouTube para acompanhar os vídeos filtrados aqui."
+  },
+  "reloadYoutubeMsg": {
+    "message": "Recarregue esta aba do YouTube para começar a filtrar os vídeos."
+  },
+  "rateLimitMsg": {
+    "message": "O YouTube pediu uma pausa rápida nas consultas. A verificação continua em alguns segundos."
+  },
+  "recheckBtn": {
+    "message": "Verificar esta página de novo"
+  },
+  "queueOne": {
+    "message": "1 vídeo na fila"
+  },
+  "queueMany": {
+    "message": "$p1$ vídeos na fila",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bannerFilteringAudio": {
+    "message": "Filtrando vídeos falados em $p1$ com legenda oficial ($p2$)...",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "bannerFiltering": {
+    "message": "Filtrando vídeos com legenda oficial em $p1$ ($p2$)...",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "bannerLoadingMore": {
+    "message": "Buscando mais vídeos em $p1$ ($p2$ encontrados)...",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "bannerEmptyAudio": {
+    "message": "Nenhum vídeo carregado aqui é falado em $p1$ com legenda oficial.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bannerEmpty": {
+    "message": "Nenhum vídeo carregado aqui tem legenda oficial em $p1$.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bannerClose": {
+    "message": "Fechar aviso"
+  },
+  "bannerLoadMore": {
+    "message": "Carregar mais vídeos"
+  },
+  "bannerStop": {
+    "message": "Parar busca"
+  },
+  "bannerPause": {
+    "message": "Pausar filtro"
+  },
+  "topic_variados": {
+    "message": "Variados"
+  },
+  "topic_jogos": {
+    "message": "Jogos"
+  },
+  "topic_viagem": {
+    "message": "Viagem"
+  },
+  "topic_vlogs": {
+    "message": "Vlogs"
+  },
+  "topic_ciencia": {
+    "message": "Ciência"
+  },
+  "topic_culinaria": {
+    "message": "Culinária"
+  },
+  "topic_noticias": {
+    "message": "Notícias"
+  },
+  "topic_cultura": {
+    "message": "Cultura"
+  },
+  "lang_pt": {
+    "message": "Português (Brasil e Portugal)"
+  },
+  "lang_pt_BR": {
+    "message": "Português (somente Brasil)"
+  },
+  "lang_pt_PT": {
+    "message": "Português (somente Portugal)"
+  },
+  "lang_en": {
+    "message": "Inglês"
+  },
+  "lang_es": {
+    "message": "Espanhol"
+  },
+  "lang_fr": {
+    "message": "Francês"
+  },
+  "lang_de": {
+    "message": "Alemão"
+  },
+  "lang_it": {
+    "message": "Italiano"
+  },
+  "lang_ja": {
+    "message": "Japonês"
+  },
+  "lang_ko": {
+    "message": "Coreano"
+  },
+  "lang_zh_Hans": {
+    "message": "Chinês Simplificado"
+  },
+  "lang_zh_Hant": {
+    "message": "Chinês Tradicional"
+  },
+  "lang_ru": {
+    "message": "Russo"
+  },
+  "lang_ar": {
+    "message": "Árabe"
+  },
+  "lang_hi": {
+    "message": "Hindi"
+  },
+  "lang_nl": {
+    "message": "Holandês"
+  },
+  "lang_pl": {
+    "message": "Polonês"
+  },
+  "lang_tr": {
+    "message": "Turco"
+  },
+  "lang_sv": {
+    "message": "Sueco"
+  },
+  "lang_uk": {
+    "message": "Ucraniano"
+  },
+  "lang_vi": {
+    "message": "Vietnamita"
+  },
+  "lang_id": {
+    "message": "Indonésio"
+  },
+  "lang_th": {
+    "message": "Tailandês"
+  },
+  "lang_he": {
+    "message": "Hebraico"
+  },
+  "lang_el": {
+    "message": "Grego"
+  },
+  "lang_cs": {
+    "message": "Tcheco"
+  },
+  "lang_ro": {
+    "message": "Romeno"
+  },
+  "lang_da": {
+    "message": "Dinamarquês"
+  },
+  "lang_fi": {
+    "message": "Finlandês"
+  },
+  "lang_no": {
+    "message": "Norueguês"
+  }
+}

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Immerty</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="brand">
+        <span class="badge-cc" aria-hidden="true">CC</span>
+        <div>
+          <h1 class="title" data-i18n="extName">Immerty</h1>
+          <p id="status-subtitle" class="subtitle" data-i18n="popupSubtitleOn">Filter active on YouTube</p>
+        </div>
+      </div>
+
+      <label class="switch" data-i18n-aria-label="toggleEnabledAria" aria-label="Turn the filter on or pause it">
+        <input id="toggle-enabled" type="checkbox" checked>
+        <span class="slider"></span>
+      </label>
+    </header>
+
+    <section class="card">
+      <label class="field-label" for="language-select" data-i18n="languageLabel">
+        Target language
+      </label>
+      <select id="language-select" class="select"></select>
+
+      <label class="option-row" for="toggle-original-audio">
+        <input id="toggle-original-audio" type="checkbox" checked>
+        <span class="option-text" data-i18n="optOriginalAudio">Require the video to be spoken in this language</span>
+      </label>
+
+      <label class="option-row" for="toggle-auto-cc-search">
+        <input id="toggle-auto-cc-search" type="checkbox" checked>
+        <span class="option-text" data-i18n="optAutoCcSearch">Apply YouTube's captions filter to searches</span>
+      </label>
+
+      <label class="option-row" for="toggle-auto-load">
+        <input id="toggle-auto-load" type="checkbox" checked>
+        <span class="option-text" data-i18n="optAutoLoad">Automatically load more videos at start</span>
+      </label>
+
+      <p id="criteria-hint" class="hint" data-i18n="hintOriginalOn">
+        Shows only videos spoken in this language with official captions. Dubbed videos stay hidden.
+      </p>
+    </section>
+
+    <section class="card">
+      <span class="field-label" data-i18n="discoverLabel">Discover videos in this language</span>
+      <div id="topics-grid" class="chip-grid"></div>
+
+      <span class="field-label sub-label" data-i18n="interestsLabel">My interests</span>
+      <form id="interest-form" class="interest-form">
+        <input
+          id="interest-input"
+          class="text-input"
+          type="text"
+          maxlength="40"
+          placeholder="e.g. Zelda, coffee, history..."
+          data-i18n-placeholder="interestPlaceholder"
+          autocomplete="off"
+        >
+        <button class="add-btn" type="submit" aria-label="Add interest" data-i18n-aria-label="addInterestAria">+</button>
+      </form>
+      <div id="interests-list" class="chip-grid"></div>
+      <p id="interests-empty-hint" class="hint" data-i18n="interestsEmptyHint">
+        Add topics you like to get ready-made searches in the chosen language.
+      </p>
+    </section>
+
+    <section id="stats-section" class="card">
+      <div class="stats-header">
+        <span class="field-label" data-i18n="statsLabel">On this YouTube page</span>
+        <span id="pending-indicator" class="pending-pill hidden" data-i18n="checking">Checking...</span>
+      </div>
+
+      <div id="youtube-stats" class="stats-grid">
+        <div class="stat-box">
+          <span id="stat-visible" class="stat-value">0</span>
+          <span class="stat-label" data-i18n="statShown">Shown</span>
+        </div>
+        <div class="stat-box stat-box-hidden">
+          <span id="stat-hidden" class="stat-value">0</span>
+          <span class="stat-label" data-i18n="statHidden">Hidden</span>
+        </div>
+      </div>
+
+      <p id="non-youtube-msg" class="hint hidden" data-i18n="nonYoutubeMsg">
+        Open a YouTube tab to follow the filtered videos here.
+      </p>
+
+      <p id="rate-limit-msg" class="warning hidden" data-i18n="rateLimitMsg">
+        YouTube asked for a short break in lookups. Checking resumes in a few seconds.
+      </p>
+
+      <button id="recheck-btn" class="secondary-btn" type="button" data-i18n="recheckBtn">
+        Check this page again
+      </button>
+    </section>
+  </div>
+
+  <script src="i18n.js"></script>
+  <script src="languages.js"></script>
+  <script src="discovery.js"></script>
+  <script src="storage.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

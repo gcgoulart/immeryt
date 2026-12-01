@@ -1,0 +1,9 @@
+# OS and editor temporary files
+.DS_Store
+Thumbs.db
+*.log
+
+# Packaged builds
+*.zip
+*.crx
+*.pem

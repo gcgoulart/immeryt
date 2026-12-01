@@ -1,0 +1,118 @@
+/* Hide-first gate: while active, hide every candidate card until explicitly approved or passed through.
+   Uses complex :not() selectors so YouTube's own author display styles are never overridden on approved cards. */
+html.yocf-active :is(
+  ytd-rich-item-renderer,
+  ytd-video-renderer,
+  ytd-compact-video-renderer,
+  ytd-grid-video-renderer,
+  ytd-playlist-video-renderer,
+  ytd-reel-item-renderer,
+  ytd-radio-renderer,
+  ytd-playlist-renderer,
+  ytd-compact-radio-renderer,
+  ytd-compact-playlist-renderer,
+  ytm-shorts-lockup-view-model-v2,
+  ytm-shorts-lockup-view-model,
+  yt-lockup-view-model,
+  ytd-backstage-post-thread-renderer,
+  ytd-backstage-post-renderer,
+  ytd-post-renderer,
+  ytd-shared-post-renderer,
+  backstage-post-view-model,
+  post-view-model
+):not(.yocf-approved):not(.yocf-passthrough):not(.yocf-approved *):not(.yocf-passthrough *):not(#movie_player *):not(ytd-miniplayer *):not(ytd-popup-container *):not(ytd-watch-metadata *):not(#comments *):not(#masthead *):not(#guide *):not(ytd-mini-guide-renderer *):not(ytd-playlist-panel-renderer *) {
+  display: none !important;
+}
+
+html.yocf-active:not(.yocf-posts-page) ytd-rich-item-renderer:has(a[href*="/post/"]),
+html.yocf-active:not(.yocf-posts-page) ytd-item-section-renderer:has(> #contents > ytd-backstage-post-thread-renderer) {
+  display: none !important;
+}
+
+.yocf-hidden,
+.yocf-empty-container {
+  display: none !important;
+}
+
+#yocf-status-banner {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 9999;
+  max-width: 370px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: rgba(15, 15, 15, 0.95);
+  color: #f1f1f1;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.38);
+  font-family: "Roboto", "Arial", sans-serif;
+  font-size: 13px;
+  line-height: 1.45;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+#yocf-status-banner .yocf-banner-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+#yocf-status-banner .yocf-pulse-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #ff2b2b;
+  margin-top: 5px;
+  flex-shrink: 0;
+  animation: yocfPulse 1.1s ease-in-out infinite;
+}
+
+@keyframes yocfPulse {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.35;
+    transform: scale(0.8);
+  }
+}
+
+#yocf-status-banner .yocf-banner-close {
+  background: transparent;
+  border: none;
+  color: #aaaaaa;
+  cursor: pointer;
+  font-size: 16px;
+  line-height: 1;
+  padding: 0 2px;
+  margin-left: auto;
+  flex-shrink: 0;
+}
+
+#yocf-status-banner .yocf-banner-close:hover {
+  color: #ffffff;
+}
+
+#yocf-status-banner .yocf-banner-actions {
+  display: flex;
+  gap: 8px;
+}
+
+#yocf-status-banner .yocf-banner-btn {
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  border-radius: 8px;
+  padding: 6px 10px;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+#yocf-status-banner .yocf-banner-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
