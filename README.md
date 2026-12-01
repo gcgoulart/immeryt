@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/images/hero.png" alt="Immerty: only videos spoken in the language you choose, with official captions" width="100%">
+  <img src="docs/images/hero.png" alt="Immeryt: only videos spoken in the language you choose, with official captions" width="100%">
 </p>
 
 <p align="center">
@@ -9,9 +9,9 @@
   <img alt="No servers" src="https://img.shields.io/badge/data-100%25%20local-374151">
 </p>
 
-# Immerty
+# Immeryt
 
-**Immerty** is a Google Chrome extension that turns YouTube into a language-immersion environment. It hides everything that gets in the way of learning and keeps on screen **only videos spoken in the language you picked that also have official captions in that same language**, made by the channel itself.
+**Immeryt** is a Google Chrome extension that turns YouTube into a language-immersion environment. It hides everything that gets in the way of learning and keeps on screen **only videos spoken in the language you picked that also have official captions in that same language**, made by the channel itself.
 
 No auto-generated captions, no machine translations, no AI dubbing, no foreign videos that are merely subtitled, no Mixes and no community posts. Just native content with captions written by people.
 
@@ -43,10 +43,10 @@ Anyone learning a language on YouTube keeps running into the same problems:
 - The channel is foreign and only has **translated captions**; the audio is still in another language.
 - The feed is cluttered with Mixes, playlists and posts that are not videos to watch.
 
-Immerty fixes this by checking **every video** before letting it appear. The result is a feed of authentic content where what you hear and what you read are in the same language.
+Immeryt fixes this by checking **every video** before letting it appear. The result is a feed of authentic content where what you hear and what you read are in the same language.
 
 <p align="center">
-  <img src="docs/images/compare.png" alt="Comparison: on the left, regular YouTube with auto-captioned, dubbed, Mix and community post items; on the right, with Immerty, only videos with official captions and audio in the chosen language" width="100%">
+  <img src="docs/images/compare.png" alt="Comparison: on the left, regular YouTube with auto-captioned, dubbed, Mix and community post items; on the right, with Immeryt, only videos with official captions and audio in the chosen language" width="100%">
   <br>
   <sub>Illustration: the same feed before and after the filter. Videos are checked first and only appear once approved.</sub>
 </p>
@@ -99,16 +99,16 @@ Immerty fixes this by checking **every video** before letting it appear. The res
 
 ## Installation
 
-Immerty is not on the Chrome Web Store yet. It is installed through Chrome's **developer mode** and takes less than two minutes.
+Immeryt is not on the Chrome Web Store yet. It is installed through Chrome's **developer mode** and takes less than two minutes.
 
 ### 1. Download the files
 
 Pick one option:
 
-- **Direct download:** [download the ZIP](https://github.com/gcgoulart/immerty/archive/refs/heads/main.zip) and extract it to a folder on your computer (for example `Documents/immerty`).
+- **Direct download:** [download the ZIP](https://github.com/gcgoulart/immeryt/archive/refs/heads/main.zip) and extract it to a folder on your computer (for example `Documents/immeryt`).
 - **With Git:**
   ```bash
-  git clone https://github.com/gcgoulart/immerty.git
+  git clone https://github.com/gcgoulart/immeryt.git
   ```
 
 > Keep the folder in a permanent place. Chrome loads the extension directly from it; if the folder is deleted or moved, the extension stops working.
@@ -118,12 +118,12 @@ Pick one option:
 1. Open Chrome and go to `chrome://extensions`.
 2. Turn on **Developer mode** in the top-right corner.
 3. Click **Load unpacked**.
-4. Select the folder that contains `manifest.json` (if you downloaded the ZIP, it is usually `immerty-main`).
-5. **Immerty** shows up in the list. Done!
+4. Select the folder that contains `manifest.json` (if you downloaded the ZIP, it is usually `immeryt-main`).
+5. **Immeryt** shows up in the list. Done!
 
 ### 3. Pin the icon and open YouTube
 
-1. Click the puzzle icon 🧩 next to the address bar and pin Immerty 📌.
+1. Click the puzzle icon 🧩 next to the address bar and pin Immeryt 📌.
 2. Open YouTube (or **reload** the tab if it was already open).
 
 > **Other browsers:** Chromium-based browsers such as Microsoft Edge and Brave also accept unpacked extensions (`edge://extensions`, `brave://extensions`).
@@ -131,7 +131,7 @@ Pick one option:
 ### Updating
 
 1. Get the new version (download a new ZIP or run `git pull` in the folder).
-2. In `chrome://extensions`, click the **reload** button ↻ on the Immerty card.
+2. In `chrome://extensions`, click the **reload** button ↻ on the Immeryt card.
 3. Reload your YouTube tabs.
 
 ---
@@ -141,7 +141,7 @@ Pick one option:
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/images/popup-dark.png">
-    <img src="docs/images/popup-light.png" alt="Immerty popup with language selector, options, discovery topics, interests and page stats" width="344">
+    <img src="docs/images/popup-light.png" alt="Immeryt popup with language selector, options, discovery topics, interests and page stats" width="344">
   </picture>
 </p>
 
@@ -215,7 +215,7 @@ When you pick a “base” language (for example **English**), every regional va
 
 ## Privacy and permissions
 
-Immerty has **no server**, no analytics, and sends your data to no one.
+Immeryt has **no server**, no analytics, and sends your data to no one.
 
 | Permission | Why it is needed |
 | --- | --- |
@@ -273,7 +273,7 @@ No. The extension works on `www.youtube.com` in a desktop browser.
 
 ## Known limitations
 
-- YouTube changes its page structure often. If some kind of card stops being filtered, please open an [issue](https://github.com/gcgoulart/immerty/issues).
+- YouTube changes its page structure often. If some kind of card stops being filtered, please open an [issue](https://github.com/gcgoulart/immeryt/issues).
 - Detecting the original audio depends on the information YouTube publishes about each video. When there is no reliable signal, the video stays hidden (the extension prefers hiding over showing something wrong).
 - Each new video has to be checked once, so the first pages take a few seconds to fill up.
 
@@ -284,7 +284,7 @@ No. The extension works on `www.youtube.com` in a desktop browser.
 ### Project structure
 
 ```
-immerty/
+immeryt/
 ├── manifest.json          # Extension manifest (Manifest V3)
 ├── icons/                 # 16, 48 and 128 px icons
 ├── _locales/              # Interface text: en, pt_BR and pt_PT
@@ -314,10 +314,10 @@ node --test tests/core.test.mjs
 
 1. Load the folder as an unpacked extension (see [Installation](#installation)).
 2. Edit the files in `src/`.
-3. Click ↻ on the Immerty card in `chrome://extensions` and reload the YouTube tab.
+3. Click ↻ on the Immeryt card in `chrome://extensions` and reload the YouTube tab.
 
 ### Translations
 
 Every piece of interface text lives in `_locales/<locale>/messages.json` (`en`, `pt_BR` and `pt_PT`), with English as the default. To add a language, copy `_locales/en/messages.json` to a new [Chrome locale folder](https://developer.chrome.com/docs/extensions/reference/api/i18n#locales) and translate the `message` values.
 
-Suggestions and fixes are welcome through [issues](https://github.com/gcgoulart/immerty/issues) and pull requests.
+Suggestions and fixes are welcome through [issues](https://github.com/gcgoulart/immeryt/issues) and pull requests.
